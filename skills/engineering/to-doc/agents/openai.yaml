@@ -1,0 +1,15 @@
+interface:
+  display_name: Documentar projeto
+  short_description: Crie e atualize READMEs e guias a partir do código
+  default_prompt:
+    Use $documentar-projeto para analisar o projeto e criar ou atualizar
+    o README com instruções de execução e testes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
