@@ -1,0 +1,14 @@
+interface:
+  display_name: to-implement
+  short_description: Implement features safely using test-driven development
+  default_prompt: Use $to-implement to implement this feature, following the existing
+    architecture and validating the result with tests.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
