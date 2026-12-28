@@ -1,0 +1,14 @@
+interface:
+  display_name: plan
+  short_description: Turn requirements into actionable engineering plans
+  default_prompt: Use $plan to analyze the requirements, inspect the project, and
+    produce an executable implementation plan with acceptance criteria and dependencies.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

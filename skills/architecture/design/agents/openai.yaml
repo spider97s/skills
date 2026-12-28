@@ -1,0 +1,14 @@
+interface:
+  display_name: design
+  short_description: Design software architecture and technical contracts
+  default_prompt: Use $design to analyze the requirements, compare architectural options,
+    and produce a justified, implementable system design.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
