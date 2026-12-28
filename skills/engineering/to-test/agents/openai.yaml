@@ -1,0 +1,13 @@
+interface:
+  display_name: TDD Test Engineer
+  short_description: Design and run tests with meaningful 97%+ coverage
+  default_prompt: Use $to-test to build and validate a TDD test suite for this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
