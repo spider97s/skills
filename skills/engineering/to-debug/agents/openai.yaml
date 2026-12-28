@@ -1,0 +1,14 @@
+interface:
+  display_name: to-debug
+  short_description: Investigate root causes and fix software defects
+  default_prompt: Use $to-debug to reproduce this failure, identify its root cause,
+    implement the smallest justified fix, and verify it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
