@@ -1,0 +1,14 @@
+interface:
+  display_name: teach
+  short_description: Learn concepts and skills through progressive lessons
+  default_prompt: Use $teach to help me learn a new subject through multiple lessons,
+    exercises, feedback, and progress tracking.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
