@@ -1,15 +1,14 @@
 interface:
   display_name: to-notion
-  short_description: Organize tarefas, projetos e rotinas no Notion
-  default_prompt:
-    Use $to-notion para organizar meu workspace, priorizar minhas tarefas
-    e montar meu planejamento semanal.
+  short_description: Organize tasks, projects, and routines in Notion
+  default_prompt: Use $to-notion to organize my workspace, prioritize my tasks, and
+    create my weekly plan.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
   products:
-    - chatgpt
-    - codex
-    - api
-    - atlas
+  - chatgpt
+  - codex
+  - api
+  - atlas
   allow_implicit_invocation: true

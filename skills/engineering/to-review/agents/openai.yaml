@@ -1,15 +1,14 @@
 interface:
   display_name: to-review
-  short_description: Revise código, detecte defeitos e priorize riscos
-  default_prompt:
-    Use $to-review para revisar as alterações do projeto e apresentar
-    achados com evidências e severidade.
+  short_description: Review code, identify defects, and prioritize risks
+  default_prompt: Use $to-review to review project changes and report findings with
+    evidence and severity.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
   products:
-    - chatgpt
-    - codex
-    - api
-    - atlas
+  - chatgpt
+  - codex
+  - api
+  - atlas
   allow_implicit_invocation: true
