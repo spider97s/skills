@@ -1,0 +1,14 @@
+interface:
+  display_name: secure
+  short_description: Assess and strengthen defensive software security
+  default_prompt: Use $secure to review this project for security risks, verify findings,
+    prioritize remediation, and validate defensive fixes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

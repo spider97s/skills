@@ -22,7 +22,7 @@ O comando termina com código 0 quando o arquivo está legível. Para as demais 
 
 - [Engenharia](skills/engineering/README.md) — Documentação, revisão, diagnóstico, implementação, refatoração e testes.
 - [Produtividade](skills/productivity/README.md) — Aprendizagem guiada e organização no Notion.
-- [Qualidade e segurança](skills/quality-security/README.md#qualidade-e-segurança) — Testes automatizados e revisão defensiva com `to-test` e `to-review`.
+- [Qualidade e segurança](skills/quality%20%26%20security/README.md#qualidade-e-segurança) — Testes automatizados e revisão defensiva com `to-test` e `to-review`.
 - [Arquitetura](skills/architecture/README.md) — Documentação de fluxos e refatoração com preservação de comportamento.
 
 Cada skill distribuída contém suas instruções, um manifesto de interface e um ícone.
@@ -51,7 +51,7 @@ The command exits with status 0 when the file is readable. For the other skills,
 
 - [Engineering](skills/engineering/README.md#engineering-skills) — Documentation, review, debugging, implementation, refactoring, and testing.
 - [Productivity](skills/productivity/README.md#productivity-skills) — Guided learning and organization in Notion.
-- [Quality and security](skills/quality-security/README.md#quality-and-security) — Automated testing and defensive review with `to-test` and `to-review`.
+- [Quality and security](skills/quality%20%26%20security/README.md#quality-and-security) — Automated testing and defensive review with `to-test` and `to-review`.
 - [Architecture](skills/architecture/README.md#architecture) — Workflow documentation and behavior-preserving refactoring.
 
 Each distributed skill includes instructions, an interface manifest, and an icon.

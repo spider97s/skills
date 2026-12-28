@@ -1,0 +1,14 @@
+interface:
+  display_name: delegate
+  short_description: Decompose work and assign tasks to capable agents
+  default_prompt: Use $delegate to break this objective into verifiable tasks, match
+    them to available agents, and dispatch work safely when authorized.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

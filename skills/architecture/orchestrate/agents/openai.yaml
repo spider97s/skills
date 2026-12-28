@@ -1,0 +1,14 @@
+interface:
+  display_name: orchestrate
+  short_description: Coordinate multi-agent execution and verified delivery
+  default_prompt: Use $orchestrate to coordinate the available agents, manage dependencies
+    and integration, verify quality gates, and deliver the requested outcome.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
