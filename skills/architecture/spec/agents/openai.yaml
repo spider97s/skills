@@ -1,0 +1,14 @@
+interface:
+  display_name: spec
+  short_description: Specify requirements and verifiable acceptance criteria
+  default_prompt: Use $spec to clarify this feature and produce a traceable requirements
+    specification with measurable acceptance criteria.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
