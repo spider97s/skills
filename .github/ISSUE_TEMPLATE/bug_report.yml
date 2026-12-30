@@ -1,0 +1,30 @@
+name: Bug report
+description: Report incorrect skill behavior, metadata, or repository tooling.
+title: "[Bug]: "
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: Affected skill, file, or workflow
+      placeholder: skills/engineering/to-doc/SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the expected behavior and actual behavior without private data.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include a sanitized prompt, agent/version, repository revision, and steps.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional evidence
+      description: Redact all secrets and personal data.

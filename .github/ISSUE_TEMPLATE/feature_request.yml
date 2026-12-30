@@ -1,0 +1,24 @@
+name: Feature request
+description: Propose a new skill or improve an existing one.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed skill or improvement
+      description: Explain the target category, inputs, output, and why existing skills are insufficient.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe how the improvement could be verified.
+    validations:
+      required: true

@@ -1,2 +1,28 @@
+# Existing exclusions
 spa
 .DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and temporary files
+.idea/
+.vscode/
+*.swp
+*.tmp
