@@ -4,6 +4,8 @@ Notable changes to this repository will be documented here. Releases use semanti
 
 ## Unreleased
 
+## 1.0.0 - 2026-12-30
+
 ### Added
 
 - Open-source contribution, security, and community guidelines.
@@ -15,3 +17,7 @@ Notable changes to this repository will be documented here. Releases use semanti
 
 - Updated architecture and engineering catalogs, including delegation, orchestration, requirements, and Docker skills.
 - Clarified portable usage and provider-specific skill discovery.
+
+### Security
+
+- Updated the CI validator dependency PyYAML to 6.0.5.
