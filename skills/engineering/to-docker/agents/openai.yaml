@@ -1,0 +1,14 @@
+interface:
+  display_name: to-docker
+  short_description: Containerize applications and optimize Docker images
+  default_prompt: Use $to-docker to containerize this application, optimize image
+    builds, and validate the resulting runtime and images.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
