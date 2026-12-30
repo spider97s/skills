@@ -2,7 +2,7 @@
 
 [English](#engineering-skills)
 
-Use estas skills para documentar projetos, revisar código, investigar falhas, implementar mudanças, refatorar e trabalhar com testes automatizados.
+Use estas skills para documentar projetos, revisar código, investigar falhas, implementar mudanças, refatorar, conteinerizar e trabalhar com testes automatizados.
 
 ## Como usar
 
@@ -20,6 +20,10 @@ Com o checkout disponível na sessão, escolha uma skill no catálogo e peça ao
 
 - [`to-review`](to-review/SKILL.md) — Avalia correção, regressões, contratos e qualidade dos testes. Apresenta achados priorizados com localização, evidência e sugestões de correção. Indique o objetivo da mudança e o diff, commit, pull request ou módulo a revisar. Para comparações, informe a base e a revisão alvo, se disponíveis.
 
+### Conteinerização
+
+- [`to-docker`](to-docker/SKILL.md) — Cria, revisa e otimiza Dockerfiles, imagens, builds e Docker Compose com validação de execução. Informe a aplicação, arquitetura alvo e restrições.
+
 ### Diagnóstico, implementação e testes
 
 - [`to-debug`](to-debug/SKILL.md) — Reproduz falhas, investiga a causa raiz e verifica a correção quando autorizada. Informe o comportamento esperado e observado, o ambiente, os passos de reprodução e as evidências disponíveis.
@@ -33,7 +37,7 @@ Com o checkout disponível na sessão, escolha uma skill no catálogo e peça ao
 
 [Português brasileiro](#skills-de-engenharia)
 
-Use these skills to document projects, review code, investigate failures, implement changes, refactor, and work with automated tests.
+Use these skills to document projects, review code, investigate failures, implement changes, refactor, containerize, and work with automated tests.
 
 ## How to use
 
@@ -50,6 +54,10 @@ With the checkout available in the session, choose a skill from the catalog and 
 ### Code review
 
 - [`to-review`](to-review/SKILL.md) — Evaluates correctness, regressions, contracts, and test quality. Reports prioritized findings with locations, evidence, and suggested fixes. Specify the purpose of the change and the diff, commit, pull request, or module to review. For comparisons, provide the base and target revisions if available.
+
+### Containerization
+
+- [`to-docker`](to-docker/SKILL.md) — Creates, reviews, and optimizes Dockerfiles, images, builds, and Docker Compose with runtime validation. Specify the application, target architecture, and constraints.
 
 ### Debugging, implementation, and testing
 

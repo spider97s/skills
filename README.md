@@ -1,57 +1,118 @@
-# Catálogo de skills
-
-[English](#skill-catalog) · [Como começar](#como-começar) · [Categorias](#categorias)
-
-Instruções reutilizáveis para agentes de engenharia, organização do trabalho e aprendizagem.
-
-## Como começar
-
-Com o checkout disponível ao agente, escolha uma skill e peça que ele leia o `SKILL.md` a partir da raiz deste repositório. Informe o projeto ou material e o escopo da tarefa.
-
-> Leia `skills/engineering/to-doc/SKILL.md` deste checkout e atualize o README do projeto, conferindo os comandos descritos na implementação.
-
-O checkout já inclui um link local para [`to-doc`](skills/engineering/to-doc/SKILL.md) em `.agents/skills/to-doc`. Se o agente carregar skills desse diretório, você pode acionar `$to-doc` pelo nome. Para conferir o acesso ao arquivo, rode na raiz do repositório.
-
-```sh
-test -r .agents/skills/to-doc/SKILL.md
-```
-
-O comando termina com código 0 quando o arquivo está legível. Para as demais skills, use os caminhos do catálogo.
-
-## Categorias
-
-- [Engenharia](skills/engineering/README.md) — Documentação, revisão, diagnóstico, implementação, refatoração e testes.
-- [Produtividade](skills/productivity/README.md) — Aprendizagem guiada e organização no Notion.
-- [Qualidade e segurança](skills/quality%20%26%20security/README.md#qualidade-e-segurança) — Validação de entregas com `qa` e segurança defensiva com `secure`.
-- [Arquitetura](skills/architecture/README.md) — Documentação de fluxos e refatoração com preservação de comportamento.
-
-Cada skill distribuída contém suas instruções, um manifesto de interface e um ícone.
-
 # Skill catalog
 
-[Português brasileiro](#catálogo-de-skills) · [Getting started](#getting-started) · [Categories](#categories)
+A curated collection of reusable agent skills for everyday software engineering, architecture, testing, security, documentation, productivity, and multi-agent orchestration.
 
-Reusable instructions for agents working on engineering, organization, and learning.
+The core instructions are written in English and are designed to be independent of the underlying AI provider. They can be used by agents that can read Markdown instructions and access the relevant working context. Provider-specific discovery, tool availability, and permissions may vary.
+
+[Português brasileiro](#catálogo-de-skills) · [Getting started](#getting-started) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
 
 ## Getting started
 
-With the checkout available to the agent, choose a skill and ask the agent to read its `SKILL.md` from this repository’s root. Specify the project or material and the task scope.
+Clone this repository, make the checkout available to your agent, and ask it to read the selected `SKILL.md`. Specify the project, task, constraints, and expected outcome.
 
-> Read `skills/engineering/to-doc/SKILL.md` in this checkout and update the project README, checking the documented commands against the implementation.
+```sh
+git clone https://github.com/spider97s/skills.git
+cd skills
+```
 
-The checkout includes a local link to [`to-doc`](skills/engineering/to-doc/SKILL.md) at `.agents/skills/to-doc`. If your agent loads skills from that directory, you can invoke `$to-doc` by name. To check file access, run from the repository root.
+Example:
+
+> Read `skills/engineering/to-doc/SKILL.md` in this checkout and update the project README. Verify all documented commands against the implementation.
+
+The repository includes a relative symlink at `.agents/skills/to-doc`. An agent that supports this discovery directory may load `to-doc` by name. To check that the link works on a Unix-like system:
 
 ```sh
 test -r .agents/skills/to-doc/SKILL.md
 ```
 
-The command exits with status 0 when the file is readable. For the other skills, use the paths in the catalog.
+For other skills, use their direct paths or install the entire skill directory in the location supported by your agent. Consult that agent's documentation before configuring automatic discovery. No agent account, API key, or runtime is bundled.
 
 ## Categories
 
-- [Engineering](skills/engineering/README.md#engineering-skills) — Documentation, review, debugging, implementation, refactoring, and testing.
-- [Productivity](skills/productivity/README.md#productivity-skills) — Guided learning and organization in Notion.
-- [Quality and security](skills/quality%20%26%20security/README.md#quality-and-security) — Release validation with `qa` and defensive security with `secure`.
-- [Architecture](skills/architecture/README.md#architecture) — Workflow documentation and behavior-preserving refactoring.
+### Architecture
 
-Each distributed skill includes instructions, an interface manifest, and an icon.
+| Skill | Purpose |
+| --- | --- |
+| [delegate](skills/architecture/delegate/SKILL.md) | Decompose work and assign independently verifiable tasks. |
+| [design](skills/architecture/design/SKILL.md) | Design systems, APIs, components, and architecture. |
+| [orchestrate](skills/architecture/orchestrate/SKILL.md) | Coordinate multi-agent execution, reviews, and integration. |
+| [plan](skills/architecture/plan/SKILL.md) | Produce scoped, dependency-aware engineering plans. |
+| [spec](skills/architecture/spec/SKILL.md) | Specify requirements and testable acceptance criteria. |
+
+### Engineering
+
+| Skill | Purpose |
+| --- | --- |
+| [to-debug](skills/engineering/to-debug/SKILL.md) | Diagnose failures and verify root-cause fixes. |
+| [to-doc](skills/engineering/to-doc/SKILL.md) | Create and maintain evidence-based technical documentation. |
+| [to-docker](skills/engineering/to-docker/SKILL.md) | Containerize systems and optimize images and builds. |
+| [to-implement](skills/engineering/to-implement/SKILL.md) | Implement changes with test-driven development. |
+| [to-refactor](skills/engineering/to-refactor/SKILL.md) | Improve code structure without changing behavior. |
+| [to-review](skills/engineering/to-review/SKILL.md) | Review changes for correctness, regression, and quality. |
+| [to-test](skills/engineering/to-test/SKILL.md) | Design, implement, and run meaningful automated tests. |
+
+### Productivity
+
+| Skill | Purpose |
+| --- | --- |
+| [teach](skills/productivity/teach/SKILL.md) | Guide learning through adaptive sessions and practice. |
+| [to-notion](skills/productivity/to-notion/SKILL.md) | Organize work and learning in Notion. |
+
+### Quality and security
+
+| Skill | Purpose |
+| --- | --- |
+| [qa](skills/quality%20%26%20security/qa/SKILL.md) | Independently validate acceptance criteria and release readiness. |
+| [secure](skills/quality%20%26%20security/secure/SKILL.md) | Assess defensive security and verify remediations. |
+
+## Skill structure
+
+```text
+skills/
+└── category/
+    └── skill-name/
+        ├── SKILL.md
+        ├── agents/
+        │   └── openai.yaml
+        └── assets/
+            └── icon.svg
+```
+
+- `SKILL.md`: reusable instructions and discovery metadata.
+- `agents/openai.yaml`: optional provider-specific interface metadata for compatible clients; required by this repository's packaging convention.
+- `assets/`: supporting resources, including icons.
+
+Skills do not grant permissions or guarantee outcomes by themselves. Review consequential actions, test generated changes, and never provide unnecessary credentials or private data.
+
+## Contributing
+
+Read the [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md). See the [changelog](CHANGELOG.md) for changes.
+
+This project is distributed under the [Apache License 2.0](LICENSE).
+
+---
+
+# Catálogo de skills
+
+Coleção de instruções reutilizáveis para agentes de engenharia de software, arquitetura, testes, segurança, documentação, produtividade e orquestração multiagente.
+
+[English](#skill-catalog) · [Como começar](#como-começar) · [Categorias](#categorias)
+
+## Como começar
+
+Disponibilize o checkout ao agente, escolha uma skill no catálogo e peça que ele leia o respectivo `SKILL.md`. Informe o projeto, o objetivo e as restrições.
+
+> Leia `skills/engineering/to-doc/SKILL.md` deste checkout e atualize o README do projeto, validando os comandos na implementação.
+
+O checkout inclui um link simbólico relativo em `.agents/skills/to-doc`, útil para agentes que reconhecem esse diretório. Para as demais skills, use seus caminhos diretos ou siga as instruções de instalação do agente.
+
+## Categorias
+
+- [Arquitetura](skills/architecture/README.md)
+- [Engenharia](skills/engineering/README.md)
+- [Produtividade](skills/productivity/README.md)
+- [Qualidade e segurança](skills/quality%20%26%20security/README.md)
+
+As instruções centrais são agnósticas ao provedor, mas o acesso a ferramentas e a descoberta de skills dependem do agente utilizado.
+
+Consulte [como contribuir](CONTRIBUTING.md), o [código de conduta](CODE_OF_CONDUCT.md), a [política de segurança](SECURITY.md) e a [licença](LICENSE).
